@@ -620,7 +620,7 @@ Array.prototype.forEach.call(document.querySelectorAll(".cl"),function(b){
 
 
 /* ================= التفعيل ================= */
-var APPS_SCRIPT_URL = "PASTE_APPS_SCRIPT_URL_HERE"; // حط هنا رابط الـ Apps Script بعد النشر
+var APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycby3EwURBDPrqV4yTGDEjS9pgs6ouchUeW27DCx2LHWsOWwNwrsm05SMo1h4kblkUQ/exec"; // حط هنا رابط الـ Apps Script بعد النشر
 function getDeviceId(){try{var d=localStorage.getItem("jn_device_id");if(!d){d="dev-"+Date.now()+"-"+Math.floor(Math.random()*999999);localStorage.setItem("jn_device_id",d)}return d}catch(e){return "dev-unknown"}}
 async function checkLicense(code){
   var url = APPS_SCRIPT_URL + "?code=" + encodeURIComponent(code.trim().toUpperCase()) + "&device=" + encodeURIComponent(getDeviceId());
